@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f7f4" />
+    <title>Bokakhat Jatiya Bidyalaya | Student Portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="class-fees.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#" aria-label="Bokakhat Jatiya Bidyalaya home">
+          <span class="brand-mark">BJ</span>
+          <span class="brand-copy"><strong>Bokakhat Jatiya</strong><small>Bidyalaya · Est. 1972</small></span>
+        </a>
+        <div class="sidebar-label">PORTAL</div>
+        <nav class="navigation" aria-label="Main navigation">
+          <button class="nav-link active" data-view="home"><span class="nav-icon">⌂</span>Overview</button>
+          <button class="nav-link" data-view="admission"><span class="nav-icon">＋</span>Apply for admission</button>
+          <button class="nav-link" data-view="fees"><span class="nav-icon">▤</span>Fee payments</button>
+          <button class="nav-link" data-view="admit-card"><span class="nav-icon">▧</span>Admit card</button>
+        </nav>
+        <div class="sidebar-footer">
+          <div class="support-card"><span class="support-icon">i</span><strong>Need help?</strong><p>Contact the school office for admission and payment assistance.</p><a href="mailto:office@bjvschool.edu.in">Contact office <span>↗</span></a></div>
+          <div class="sidebar-user"><span class="avatar">S</span><span><strong>Student portal</strong><small>Academic year 2026–27</small></span></div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div class="breadcrumbs">Bokakhat Jatiya Bidyalaya <span>/</span> <strong id="crumb-label">Overview</strong></div>
+          <div class="topbar-actions"><span class="year-chip"><i></i> Academic year 2026–27</span><button class="admin-toggle" id="admin-toggle" aria-pressed="false"><span>⚙</span> Admin view</button></div>
+        </header>
+
+        <section class="view active" id="view-home">
+          <div class="welcome-row">
+            <div><p class="eyebrow">STUDENT &amp; PARENT PORTAL</p><h1>Welcome to your<br /><span>school portal.</span></h1><p class="intro">Apply for admission, manage school fees, and access your documents — all in one place.</p></div>
+            <div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div><div class="book book-one"></div><div class="book book-two"></div><div class="plant">✳</div><span class="art-caption">LEARN · GROW · SHINE</span></div>
+          </div>
+          <div class="quick-actions">
+            <button class="action-card admission-action" data-view="admission"><span class="action-icon">↗</span><span class="action-title">New admission</span><span class="action-desc">Start an application for the new academic year.</span><span class="action-link">Apply now <b>→</b></span></button>
+            <button class="action-card fees-action" data-view="fees"><span class="action-icon">₹</span><span class="action-title">Pay school fees</span><span class="action-desc">Find a student, check dues, and submit a payment.</span><span class="action-link">View fees <b>→</b></span></button>
+            <button class="action-card card-action" data-view="admit-card"><span class="action-icon">▧</span><span class="action-title">Admit card</span><span class="action-desc">Check eligibility and access an issued admit card.</span><span class="action-link">Open documents <b>→</b></span></button>
+          </div>
+          <div class="lower-grid">
+            <section class="panel fee-panel"><div class="panel-heading"><div><p class="eyebrow">FEE INFORMATION</p><h2>Fee structure</h2></div><span class="tag">2026–27</span></div><div class="fee-row"><span><span class="fee-dot green"></span>Admission fee</span><strong id="home-admission-fee">₹ 2,500</strong></div><div class="fee-row"><span><span class="fee-dot amber"></span>Monthly tuition fee</span><strong id="home-monthly-fee">₹ 800 <small>/ month</small></strong></div><p class="fine-note"><span>ⓘ</span> Late fee: ₹5 per day for each unpaid month.</p><button class="text-button" data-view="fees">Check student dues <span>→</span></button></section>
+            <section class="panel notice-panel"><div class="notice-title"><span class="notice-icon">✦</span><div><p class="eyebrow">SCHOOL NOTICE</p><h2>Important information</h2></div></div><p>Keep your transaction reference number after making a payment. Payments are confirmed after the school verifies the bank statement.</p><div class="notice-meta"><span class="notice-dot"></span> Payment confirmation may take 1–2 working days</div><div class="notice-footer"><span>Admissions open for 2026–27</span><button data-view="admission" class="text-button">Read more →</button></div></section>
+          </div>
+          <div class="prototype-note"><span>◈</span><span><strong>Portal information</strong> — The hosted portal reads fee details from the school sheet. UPI payments are submitted for bank-statement verification; approval and enrolment are completed by the school office.</span></div>
+        </section>
+
+        <section class="view" id="view-admission">
+          <div class="page-heading"><div><p class="eyebrow">JOIN OUR SCHOOL</p><h1>Admission application</h1><p class="intro">Complete the student details and submit the admission fee reference to apply.</p></div><span class="step-badge"><span>01</span> Application</span></div>
+          <div class="form-layout">
+            <form class="panel form-panel" id="admission-form">
+              <div class="section-title"><span class="number-badge">01</span><div><h2>Student information</h2><p>Enter details as they appear on official documents.</p></div></div>
+              <div class="form-grid">
+                <label class="field full">Student's full name <span class="required">*</span><input name="name" required placeholder="e.g. Ananya Sharma" /></label>
+                <label class="field">Date of birth <span class="required">*</span><input name="dob" type="date" required /></label>
+                <label class="field">Applying for class <span class="required">*</span><select name="className" id="admission-class" required><option value="">Loading classes from fee sheet…</option></select></label>
+                <p class="class-fee-status full" id="class-fee-status" role="status">Loading class list from the school's published fee structure…</p>
+                <div class="class-fee-preview full hidden" id="class-fee-preview" aria-live="polite"></div>
+                <label class="field">Caste <select name="caste"><option value="">Select caste (optional)</option><option>General</option><option>OBC</option><option>SC</option><option>ST</option><option>Other</option><option>Prefer not to say</option></select></label>
+                <label class="field">Gender<select name="gender"><option value="">Select</option><option>Female</option><option>Male</option><option>Other</option></select></label>
+                <label class="field">Parent / guardian name <span class="required">*</span><input name="guardian" required placeholder="Parent or guardian's name" /></label>
+                <label class="field">Mobile number <span class="required">*</span><input name="phone" type="tel" inputmode="numeric" pattern="[\d+\(\)\s\-]{7,16}" required placeholder="+91 98765 43210" /></label>
+                <label class="field full">Home address <span class="required">*</span><textarea name="address" required rows="3" placeholder="Village / town, district, state, PIN code"></textarea></label>
+              </div>
+              <div class="section-title payment-section"><span class="number-badge">02</span><div><h2>Admission fee payment</h2><p>Pay the fee and enter your transaction reference.</p></div></div>
+              <div class="admission-amount"><span>Admission fee <small>As per school fee structure</small></span><strong id="admission-amount">₹ 2,500</strong></div>
+              <div class="payment-methods"><span class="method-label">Choose a payment app</span><div class="method-options"><label><input type="radio" name="paymentApp" value="Google Pay" checked /><span class="method-pill"><i class="gpay">G</i> Google Pay</span></label><label><input type="radio" name="paymentApp" value="PhonePe" /><span class="method-pill"><i class="phonepe">पे</i> PhonePe</span></label><label><input type="radio" name="paymentApp" value="Paytm" /><span class="method-pill"><i class="paytm">P</i> Paytm</span></label></div><button class="secondary-button payment-launch" id="admission-pay-now" type="button">Pay admission fee <span>↗</span></button><p class="helper-text">After paying, return here and enter the UTR/reference number shown by your payment app.</p></div>
+              <label class="field">UTR / transaction reference number <span class="required">*</span><input name="reference" required placeholder="Enter the 12-digit UTR / reference number" /><small>Payment will be confirmed by the school against its bank statement.</small></label>
+              <label class="checkbox-field"><input type="checkbox" required /><span>I confirm these details are correct and consent to the school using them to process this application.</span></label>
+              <button class="primary-button" type="submit">Submit admission application <span>→</span></button>
+            </form>
+            <aside class="side-stack"><div class="panel side-panel"><span class="side-icon">✦</span><h3>Before you apply</h3><ul><li>Keep the student's birth certificate handy.</li><li>Check the spelling of names carefully.</li><li>Save your UTR/reference number after payment.</li><li>Applications are reviewed by the school office.</li></ul></div><div class="panel side-panel fee-summary"><p class="eyebrow">YOUR APPLICATION FEE</p><div class="fee-summary-line"><span>Admission fee</span><strong id="admission-side-fee">₹ 2,500</strong></div><div class="fee-summary-line total"><span>Amount due</span><strong id="admission-side-total">₹ 2,500</strong></div><p>Application status will be available from the school office.</p></div></aside>
+          </div>
+        </section>
+
+        <section class="view" id="view-fees">
+          <div class="page-heading"><div><p class="eyebrow">STUDENT ACCOUNT</p><h1>Fees &amp; payments</h1><p class="intro">Look up a student to see payment history, upcoming fees, and current dues.</p></div></div>
+          <section class="panel lookup-panel"><div class="lookup-copy"><span class="lookup-icon">⌕</span><div><h2>Find a student</h2><p>Search by student ID or class and roll number; date of birth is required to protect payment details.</p></div></div><form id="student-lookup" class="lookup-form"><label class="field">Search by<select id="lookup-mode"><option value="id">Student ID</option><option value="roll">Class &amp; roll number</option></select></label><label class="field" id="student-id-field">Student ID<input id="lookup-id" placeholder="e.g. BJV-2026-001" /></label><div class="field roll-fields hidden" id="student-roll-fields"><label class="field">Class<select id="lookup-class"><option value="">Select class</option></select></label><label class="field">Roll number<input id="lookup-roll" inputmode="numeric" placeholder="e.g. 12" /></label></div><label class="field">Date of birth<input id="lookup-dob" type="date" required /></label><button class="primary-button lookup-button" type="submit">Find student <span>→</span></button></form></section>
+          <div id="student-result" class="student-result hidden"></div>
+          <section class="panel empty-state" id="fees-empty"><div class="empty-illustration">▤</div><h2>Your student account will appear here</h2><p>Search with a student ID or class and roll number to view fees and payment history.</p></section>
+          <section class="panel fee-account hidden" id="fee-account"></section>
+        </section>
+
+        <section class="view" id="view-admit-card">
+          <div class="page-heading"><div><p class="eyebrow">EXAM DOCUMENTS</p><h1>Admit card</h1><p class="intro">Admit cards issued by the school are available here once fee dues are cleared.</p></div></div>
+          <section class="panel admit-lookup"><div class="empty-illustration">▧</div><div><h2>Check admit card availability</h2><p>Enter the student ID and date of birth to check eligibility. All monthly fees must be paid and the school must issue the card.</p><form id="admit-lookup-form" class="admit-lookup-form"><input id="admit-student-id" placeholder="Enter student ID" required /><input id="admit-student-dob" type="date" aria-label="Student date of birth" required /><button class="primary-button" type="submit">Check status <span>→</span></button></form><div id="admit-result"></div></div></section>
+        </section>
+
+        <section class="view" id="view-admin">
+          <div class="page-heading"><div><p class="eyebrow">SCHOOL OFFICE</p><h1>Administration</h1><p class="intro">Review applications, reconcile payments, and manage student records.</p></div><span class="admin-mode-tag">SECURE ADMIN</span></div>
+          <div class="prototype-note admin-warning"><span>⚠</span><span><strong>Secure access:</strong> Admin actions require the passphrase configured privately in Apps Script. It cannot be recovered; if forgotten, run <code>configureAdminPassphrase()</code> again in the bound Apps Script project to set a new one.</span></div>
+          <section class="panel admin-login-panel" id="admin-login-panel"><h2>Admin sign-in</h2><p>Enter the school office passphrase to review applications and statements.</p><form id="admin-login-form"><label class="field">Admin passphrase<input id="admin-passphrase" type="password" autocomplete="current-password" required /></label><button class="primary-button" type="submit">Sign in <span>→</span></button></form><p id="admin-login-feedback" class="statement-feedback" role="status"></p></section>
+          <div id="admin-workspace" class="hidden">
+          <div class="admin-stats" id="admin-stats"></div>
+          <section class="panel admin-panel"><div class="panel-heading"><div><p class="eyebrow">ADMISSIONS</p><h2>Applications awaiting review</h2></div><span class="count-tag" id="application-count">0 applications</span></div><div class="table-wrap" id="applications-table"></div></section>
+          <section class="admin-columns">
+            <div class="panel admin-panel"><div class="panel-heading"><div><p class="eyebrow">BANK RECONCILIATION</p><h2>Upload statement</h2></div><span class="side-icon">↥</span></div><p class="admin-description">Upload a CSV with <code>date</code>, <code>reference</code>, and <code>direction</code> plus <code>amount</code> or separate credit/debit columns, or a text-based PDF statement. Only exact reference-and-amount matches on credits verify a payment.</p><label class="upload-zone"><input id="statement-file" type="file" accept=".csv,text/csv,.pdf,application/pdf" /><span class="upload-icon">↑</span><strong>Choose a CSV or PDF statement</strong><small>PDF text must contain transaction date, reference and amount</small></label><div id="statement-feedback" class="statement-feedback"></div></div>
+            <div class="panel admin-panel"><div class="panel-heading"><div><p class="eyebrow">FEE SETTINGS</p><h2>School fee structure</h2></div></div><p class="admin-description">Admission, monthly, and yearly fees are read directly from the <strong>FEE STRUCTURE</strong> tab. The class's <code>Yearly Fee</code> is used as its admission fee. Update that sheet to change fees.</p><a class="text-button" href="https://docs.google.com/spreadsheets/d/1NtRel6KCt-wdNNVIgyRFSgBLJf12drymHPCpd4DGyOg/edit" target="_blank" rel="noopener noreferrer">Open fee spreadsheet ↗</a></div>
+          </section>
+          <section class="panel admin-panel"><div class="panel-heading"><div><p class="eyebrow">ENROLLED STUDENTS</p><h2>Student records</h2></div><span class="count-tag" id="students-count">0 students</span></div><div class="table-wrap" id="students-table"></div></section>
+          <section class="panel admin-panel"><div class="panel-heading"><div><p class="eyebrow">BANK STATEMENT</p><h2>Imported transactions</h2></div></div><div class="table-wrap" id="statement-table"></div></section>
+          <button class="secondary-button" id="admin-logout" type="button">Sign out</button>
+          </div>
+        </section>
+        <footer class="page-footer"><span>© 2026 Bokakhat Jatiya Bidyalaya</span><span>Made for learning, built for community.</span></footer>
+      </main>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <dialog id="payment-dialog" class="modal"><form method="dialog"><button class="modal-close" aria-label="Close">×</button></form><p class="eyebrow">FEE PAYMENT</p><h2>Submit a fee payment</h2><div id="payment-dialog-body"></div></dialog>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+.class-fee-status{font-size:9px;color:#7e8982;line-height:1.5;margin:-5px 0 0}
+.class-fee-status.error{color:#a85c4f}
+.class-fee-preview{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border:1px solid #e5ece6;background:#f7faf7;border-radius:6px;padding:9px 11px;margin-top:-5px}
+.class-fee-preview span{color:#78847c;font-size:9px;margin-right:auto}
+.class-fee-preview strong{font-size:9px;color:#287458;background:#eaf3ed;border-radius:4px;padding:5px 7px}
+.fee-settings-form{grid-template-columns:1fr}
+.fee-settings-form .secondary-button{grid-column:auto}
+@media(max-width:560px){.class-fee-preview{gap:5px}.class-fee-preview span{flex-basis:100%}}
+.lookup-form{grid-template-columns:repeat(4,minmax(0,1fr))}
+.admin-login-panel{padding:20px;margin:0 0 16px}
+.admin-login-panel h2{font:700 14px Manrope,sans-serif;margin:0 0 6px}
+.admin-login-panel>p{font-size:10px;color:#818b85;margin:0 0 13px}
+.admin-login-panel form{display:flex;align-items:end;gap:12px;max-width:560px}
+.admin-login-panel .field{flex:1}
+.admin-login-panel .primary-button{white-space:nowrap}
+.admin-login-panel .statement-feedback{margin:10px 0 0}
+.payment-launch{margin:11px 0 0;background:#f1f6f1;color:#367653;border:1px solid #dfe9df}
+.payment-launch:disabled{opacity:.55;cursor:not-allowed}
+#monthly-payment-form .payment-launch{width:100%}
+@media(max-width:900px){.lookup-form{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.lookup-form{grid-template-columns:1fr}.admin-login-panel form{align-items:stretch;flex-direction:column}.admin-login-panel .primary-button{width:100%}}
